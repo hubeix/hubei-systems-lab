@@ -1,0 +1,7 @@
+interface:
+  display_name: "Hubei Systems Lab"
+  short_description: "Systems, embedded and simulation engineering"
+  brand_color: "#7252A8"
+  default_prompt: "Use Hubei Systems Lab to inspect my project, implement the requested engineering work, and verify the result."
+policy:
+  allow_implicit_invocation: true
