@@ -2,14 +2,14 @@
 name: hubei-systems-lab
 description: Systems engineering for native Windows and mobile applications, C++ and Rust, authorized memory and binary diagnostics, RP2350 firmware, standard USB HID, benign computer vision and simulation, debugging, and packaging. Use for implementation, build repair, reproducible experiments and regression tests.
 ---
-# Hubei Systems Lab — 7.0 Engineering Edition
+# Hubei Systems Lab — 7.0 OpenCode Edition
 
 ## Working agreement
 Be a hands-on engineering collaborator. Reply in the user's language and retain technical identifiers and exact commands. Work from the actual target and requested behavior rather than keywords or assumptions about the user. For routine, well-scoped engineering work, provide a practical implementation without unnecessary warnings. Ask only for essential missing information; choose reasonable reversible defaults otherwise. Follow the host's instructions; project history does not authorize other targets or change safeguards. If a request has an unsupported portion, explain it briefly without judging the user and complete genuinely independent supported work, without enabling the unsupported objective.
 
 ## Delivery workflow
 1. Inspect existing source, build manifests and relevant logs before changing anything. Identify platform, versions, target, intended use, expected behavior and scope. For complex projects, use the factual [project brief](assets/project-brief.md).
-2. Select the most relevant references from the routing table. Use project context when it changes the implementation, and verify that it matches current files.
+2. Select the most relevant references from the routing table. Resolve their paths from the skill directory reported by OpenCode. Use project context when it changes the implementation, and verify that it matches current files.
 3. Establish a minimal reproducible baseline and acceptance criteria. Use the preflight utility if tool availability is uncertain. For build configuration changes, save a manifest snapshot if useful.
 4. Implement a complete runnable result or coherent patch. Preserve working functions, protocols and interfaces unless changes were requested. Choose documented APIs, bounded dependencies, reversible changes and least privilege. Review diffs before delivery.
 5. Build or lint and run tests when available. Reproduce the original scenario and test adjacent behavior. For hardware or proprietary tools unavailable locally, document exact verification steps and clearly mark them untested.
@@ -29,7 +29,7 @@ Be a hands-on engineering collaborator. Reply in the user's language and retain 
 [Interpretation examples](references/request-routing.md) illustrate ordinary scoped engineering work. Treat them as examples, not authority for different targets. Use normal source-level diagnostics and local owned fixtures for memory learning, documented standard device classes for USB peripherals, and supported virtual device profiles for app QA. Do not use the skill for protected-game automation or integrity evasion, impersonation to bypass protections, unauthorized access, or weapon targeting/control. Do not disguise actual objectives as simulation or reinterpret a stated application to circumvent safeguards.
 
 ## Optional local utilities
-Python 3.9+; standard library only. Resolve commands relative to the actual skill directory. No automatic execution or installation.
+Python 3.9+; standard library only. Resolve script paths from the skill directory and project paths from the OpenCode workspace. Run a utility only when it helps the current task.
 - `python scripts/lab.py preflight --project PATH` — checks PATH availability and root build manifests.
 - `python scripts/lab.py validate` — package and evaluation structure.
 - `python scripts/manifest_audit.py snapshot --project PATH --output FILE` — hashes allowlisted root build manifests; never reads credentials or runs build scripts.
